@@ -309,7 +309,7 @@ Users:
 codegen/
 ├── pom.xml
 ├── src/main/java/com.gauravkabra/
-│   └── CodeGenerator.java
+│   └── CodeGen.java
 ├── src/main/resources/
 │   ├── schema/
 │   │   └── user.xml
