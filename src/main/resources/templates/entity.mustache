@@ -1,0 +1,29 @@
+package {{packageName}};
+
+public class {{className}} {
+
+{{#fields}}
+    private {{type}} {{name}};
+{{/fields}}
+
+    public {{className}}(
+{{#fields}}
+        {{type}} {{name}}{{^last}},{{/last}}
+{{/fields}}
+    ) {
+{{#fields}}
+        this.{{name}} = {{name}};
+{{/fields}}
+    }
+
+{{#fields}}
+    public {{type}} get{{capitalizedName}}() {
+        return {{name}};
+    }
+
+    public void set{{capitalizedName}}({{type}} {{name}}) {
+        this.{{name}} = {{name}};
+    }
+
+{{/fields}}
+}

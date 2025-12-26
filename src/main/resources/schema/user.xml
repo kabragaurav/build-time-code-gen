@@ -1,0 +1,5 @@
+<entity name="User" package="com.gauravkabra">
+    <field name="id" type="Long"/>
+    <field name="name" type="String"/>
+    <field name="isActive" type="Boolean"/>
+</entity>
